@@ -1,4 +1,4 @@
-const CACHE = 'scienze-irene-v4';
+const CACHE = 'scienze-irene-v5';
 
 const ASSETS = [
   './',
@@ -23,6 +23,7 @@ const ASSETS = [
   './teorie-atomiche-allenamento.html',
   './teorie-atomiche.html',
   './index.html',
+  './piano-scienze-motorie.html',
   './interazioni-allenamento.html',
   './interazioni.html',
   './manifest.json',
