@@ -1,4 +1,4 @@
-const CACHE = 'scienze-irene-v6';
+const CACHE = 'scienze-irene-v7';
 
 const ASSETS = [
   './',
@@ -31,6 +31,7 @@ const ASSETS = [
   './popolazioni-allenamento.html',
   './popolazioni.html',
   './evoluzione.html',
+  './cellula.html',
   './style.css',
   './viventi-allenamento.html',
   './viventi.html',
